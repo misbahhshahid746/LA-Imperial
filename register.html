@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Page</title>
+    <link rel="stylesheet" href="css/loginregister.css">
+</head>
+<body>
+    
+    <video class="bg-video" autoplay loop muted playsinline>
+        <source src="images/WhatsApp Video 2025-12-16 at 2.36.29 AM.mp4" type="video/mp4">
+    </video>
+
+   
+    <div class="register-box">
+        <h2>Register</h2>
+
+        <div class="input-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter full name">
+        </div>
+
+        <div class="input-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter email">
+        </div>
+
+        <div class="input-group password-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter password">
+            <span class="toggle" id="toggle" onclick="togglePassword()">👁</span>
+        </div>
+
+        <button onclick="register()">Register</button>
+
+        <p id="msg" style="text-align:center;margin-top:10px;"></p>
+
+        <div class="text">
+            Already have an account? <a href="login.html">Login</a>
+        </div>
+    </div>
+
+    <script>
+    function togglePassword() {
+        const pass = document.getElementById("password");
+        const toggle = document.getElementById("toggle");
+        if (pass.type === "password") {
+            pass.type = "text";
+            toggle.textContent = "🙈";
+        } else {
+            pass.type = "password";
+            toggle.textContent = "👁";
+        }
+    }
+
+    function register() {
+        const nameField = document.getElementById("name");
+        const emailField = document.getElementById("email");
+        const passField = document.getElementById("password");
+        const msg = document.getElementById("msg");
+
+        const name = nameField.value.trim();
+        const email = emailField.value.trim();
+        const pass = passField.value.trim();
+
+        if (name === "" || email === "" || pass === "") {
+            msg.textContent = "Please fill all the fields";
+            msg.style.color = "red";
+        }
+        else if (pass.length < 8) {
+            msg.textContent = "Password must contain at least 8 characters";
+            msg.style.color = "red";
+        }
+        else if (!/[A-Z]/.test(pass)) {
+            msg.textContent = "Password must contain one capital letter";
+            msg.style.color = "red";
+        }
+        else if (!/[0-9]/.test(pass)) {
+            msg.textContent = "Password must contain one number";
+            msg.style.color = "red";
+        }
+        else if (!/[!@#$%^&*()]/.test(pass)) {
+            msg.textContent = "Password must contain one special character";
+            msg.style.color = "red";
+        }
+        else {
+
+            
+            
+            const user = {
+                name: name,
+                email: email,
+                password: pass
+            };
+
+            localStorage.setItem("userData", JSON.stringify(user));
+
+            msg.textContent = "Registration Successful!";
+            msg.style.color = "green";
+
+            nameField.value = "";
+            emailField.value = "";
+            passField.value = "";
+        }
+    }
+</script>
+
+</body>
+</html>

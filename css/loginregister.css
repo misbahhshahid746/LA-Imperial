@@ -1,0 +1,456 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+}
+
+.bg-video{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-1;
+    filter: blur(6px) brightness(0.6);
+}
+
+.register-box{
+    width:350px;
+    background:rgba(0,0,0,0.75);
+    padding:30px;
+    border-radius:10px;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    color:#fff;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.input-group{
+    margin-bottom:15px;
+    position:relative;
+}
+
+label{
+    display:block;
+    margin-bottom:5px;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:5px;
+    outline:none;
+    color:black;  
+}
+
+.password-group .toggle{
+    position:absolute;
+    right:10px;
+    top:35px;
+    cursor:pointer;
+    user-select:none;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+button:hover{
+    background:red;
+    color:white;
+}
+
+.text{
+    text-align:center;
+    margin-top:15px;
+    font-size:14px;
+}
+
+.text a{
+    color:#fff;
+    text-decoration:underline;
+}
+
+@media(max-width:400px){
+    .register-box{
+        width:90%;
+    }
+}
+/* about us starts */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fff;
+    color:#000;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+
+h1{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:15px;
+}
+h2{
+    margin-bottom:15px;
+}
+.lead{
+    text-align:center;
+    max-width:750px;
+    margin:auto;
+    font-size:18px;
+    color:#444;
+}
+
+
+.hero-img{
+    width:100%;
+    height:320px;
+    margin:45px 0;
+    background-image:url("../img/WhatsApp Image 2025-12-15 at 8.45.05 PM.jpeg");
+    background-size:cover;
+    background-position:center;
+    border-radius:12px;
+}
+
+
+.stats{
+    display:flex;
+    gap:25px;
+    margin:50px 0;
+}
+
+.stat{
+    flex:1;
+    border:1px solid #000;
+    padding:30px 20px;
+    text-align:center;
+    transition:.3s;
+}
+
+.stat b{
+    font-size:38px;
+    display:block;
+    margin-bottom:6px;
+}
+
+.stat:hover{
+    background:#000;
+    color:#fff;
+    transform:translateY(-6px);
+}
+
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    margin-bottom:60px;
+}
+
+.feature{
+    border:1px solid #000;
+    padding:25px;
+    transition:.3s;
+}
+
+.feature:hover{
+    background:#000;
+    color:#fff;
+    transform:translateY(-6px);
+}
+
+
+.two-col{
+    margin-bottom:50px;
+}
+
+.mission ul{
+    margin-top:10px;
+    padding-left:20px;
+}
+.mission li{
+    margin-bottom:6px;
+}
+
+
+.team-title{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.team-cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.team-card{
+    background:#000;
+    color:#fff;
+    padding:25px 20px;
+    text-align:center;
+    border-radius:12px;
+    min-height:220px;
+    transition:.3s;
+}
+
+.team-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.avatar{
+    width:60px;
+    height:60px;
+    background:#fff;
+    color:#000;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+    font-size:20px;
+    margin:0 auto 12px;
+}
+
+.team-card p{
+    font-size:14px;
+    opacity:.8;
+}
+
+
+@media(max-width:992px){
+    .team-cards{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:768px){
+    .stats{
+        flex-direction:column;
+    }
+    .features{
+        grid-template-columns:1fr;
+    }
+}
+
+@media(max-width:576px){
+    .team-cards{
+        grid-template-columns:1fr;
+    }
+    h1{
+        font-size:32px;
+    }
+}
+
+/* login page starts */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+}
+
+.bg-video{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-1;
+    filter: blur(6px) brightness(0.6);
+}
+
+.login-box{
+    width:350px;
+    background:rgba(0,0,0,0.75);
+    padding:30px;
+    border-radius:10px;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    color:#fff;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.input-group{
+    margin-bottom:15px;
+    position:relative;
+}
+
+label{
+    display:block;
+    margin-bottom:5px;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:5px;
+    outline:none;
+    color:black;              
+}
+
+.password-group .toggle{
+    position:absolute;
+    right:10px;
+    top:35px;
+    cursor:pointer;
+    user-select:none;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+button:hover{
+    background:red;
+    color:white;
+}
+
+.text{
+    text-align:center;
+    margin-top:15px;
+    font-size:14px;
+}
+
+.text a{
+    color:#fff;
+    text-decoration:underline;
+}
+
+@media(max-width:400px){
+    .login-box{
+        width:90%;
+    }
+}
+/* gallery page starts */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    background-color: #000; 
+    color: #fff;            
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+}
+
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+
+.gallery img {
+    width: 250px;           
+    height: 250px;          
+    object-fit: cover;
+    border: 2px solid #fff; 
+    transition: transform 0.3s, filter 0.3s;
+    cursor: pointer;
+}
+
+
+.gallery img:hover {
+    transform: scale(1.05);
+    filter: brightness(1.2);
+}
+
+.gallery img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+  }
+
+  .gallery img:hover {
+    transform: scale(1.5);
+    z-index: 10;         
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4); 
+    position: relative;
+  }
+
+
+@media (max-width: 1024px) {
+    .gallery img {
+        width: 180px;
+        height: 130px;
+    }
+}
+
+@media (max-width: 768px) {
+    .gallery img {
+        width: 150px;
+        height: 110px;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery img {
+        width: 100px;
+        height: 80px;
+    }
+}
+

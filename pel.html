@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>| Log In | LA Imperial |</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/logo_black_icon.png">
+</head>
+
+<body class="page-layout">
+
+    <div class="main-navbar">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top">
+            <div class="container-fluid">
+
+                <img src="images/LOGO (2).png" class="big-logo">
+
+                <button class="navbar-toggler shadow-none border-0" type="button"
+                    data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+                    aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="offcanvas offcanvas-end bg-black" tabindex="-1" id="offcanvasNavbar"
+                    aria-labelledby="offcanvasNavbarLabel">
+                    
+                    <div class="offcanvas-header justify-content-end d-lg-none">
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav mx-auto fs-5">
+                            <li class="nav-item mx-2"><a class="nav-link item" href="index.html">Home</a></li>
+
+                            <li class="nav-item dropdown mx-2">
+                                <a class="nav-link dropdown-toggle item" data-bs-toggle="dropdown" href="#">Products</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="samsung.html">Samsung</a></li>
+                                    <li><a class="dropdown-item" href="pel.html">PEL</a></li>
+                                    <li><a class="dropdown-item" href="haier.html">Haier</a></li>
+                                    <li><a class="dropdown-item" href="dawlance.html">Dawlance</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item mx-2"><a class="nav-link item" href="about.html">About Us</a></li>
+                            <li class="nav-item mx-2"><a class="nav-link item" href="contact.html">Contact</a></li>
+                            <li class="nav-item mx-2"><a class="nav-link item" href="sevices.html">Services</a></li>
+                            <li class="nav-item mx-2"><a class="nav-link item" href="faqs.html">FAQs</a></li>
+                            <li class="nav-item mx-2"><a class="nav-link item" href="photo_gallery.html">Product Gallery</a></li>
+                        </ul>
+
+                        <div class="d-flex btn-container">
+                            <a href="register.html" class="btn btn-custom">Sign Up</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </nav>
+    </div>
+
+    <main class="main-content">
+        <section class="banner-section">
+        <video class="banner-video" autoplay muted loop playsinline>
+            <source src="images/BANNER_FOR_PEL.mp4" type="video/mp4">
+        </video>
+        <div class="banner-content text-center">
+            <h1>PEL</h1>
+            <p class="lead">Your First Choice</p>
+        </div>
+  </section>
+  <div class="container pt-5 pb-5">
+    <h2 class="text-center mb-4 fw-bold">Our Products</h2>
+    <div class="text-center mb-5">
+        <button class="btn btn-customm m-1" onclick="filterSelection('all')">Show All</button>
+        <button class="btn btn-customm m-1" onclick="filterSelection('refrigerator')">Refrigerators</button>
+        <button class="btn btn-customm m-1" onclick="filterSelection('ac')">Air Conditioners</button>
+        <button class="btn btn-customm m-1" onclick="filterSelection('led')">LEDs</button>
+        <button class="btn btn-customm m-1" onclick="filterSelection('waterdispenser')">Water Dispensers</button>
+        <button class="btn btn-customm m-1" onclick="filterSelection('washingmachine')">Washing Machines</button>
+    </div>
+    <div class="row g-4">
+       <div class="col-12 col-md-6 col-lg-3 filter-item" data-category="refrigerator">  <!-- Product 1 -->
+            <div class="card product-card">
+                <div class="image-box">
+                    <img src="images/Rfregirator_1_PEL.png" alt="Refrigerator">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">PEL DIGITRON InverterOn Flat Glassdoor Refrigrator </h5>
+                    <div class="stars">
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                    </div>
+                    <h5 class="text-dark mb-3">Rs. 1,07,500</h5>
+                    <button class="btn btn-customm">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3 filter-item" data-category="refrigerator">  <!-- Product 2 -->
+            <div class="card product-card">
+                <div class="image-box">
+                    <img src="images/Refrigrator_2_PEL.png" alt="Refrigerator">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">Pel InverterOn Flat Glass Door Refrigrator </h5>
+                    <div class="stars">
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                    </div>
+                    <h5 class="text-dark mb-3">Rs. 90,900</h5>
+                    <button class="btn btn-customm">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+         <div class="col-12 col-md-6 col-lg-3 filter-item" data-category="refrigerator">  <!-- Product 3 -->
+            <div class="card product-card">
+                <div class="image-box">
+                    <img src="images/Refrigrator_3_PEL.png" alt="Refrigerator">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">Pel InverterOn Refrigerator PRINVO VCM </h5>
+                    <div class="stars">
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                    </div>
+                    <h5 class="text-dark mb-3">Rs. 84,900</h5>
+                    <button class="btn btn-customm">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3 filter-item" data-category="refrigerator">  <!-- Product 4 -->
+            <div class="card product-card">
+                <div class="image-box">
+                    <img src="images/Refrigrator_4_PEL.png" alt="Refrigerator">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">PEL Life Pro Refrigerator PRINVO VCM </h5>
+                    <div class="stars">
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                    </div>
+                    <h5 class="text-dark mb-3">Rs. 63,900</h5>
+                    <button class="btn btn-customm">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+         <div class="col-12 col-md-6 col-lg-3 filter-item" data-category="refrigerator">  <!-- Product 5 -->
+            <div class="card product-card">
+                <div class="image-box">
+                    <img src="images/Refrigrator_5_PEL.png" alt="Refrigerator">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">PEL Ultra InverterOn Glass Door Refrigerator </h5>
+                    <div class="stars">
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                    </div>
+                    <h5 class="text-dark mb-3">Rs. 1,01,900</h5>
+                    <button class="btn btn-customm">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <!-- Category 2 ACs -->
+        <div class="col-12 col-md-6 col-lg-3 filter-item" data-category="ac">  <!-- Product 6 -->
+            <div class="card product-card">
+                <div class="image-box">
+                    <img src="images/Air_Conditioner_1PEL.png" alt="Air Conditioner">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">PEL InverterOn Jumbo X T3 (H&C) Air Conditioner</h5>
+                    <div class="stars">
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                    </div>
+                    <h5 class="text-dark mb-3">Rs. 1,38,900</h5>
+                    <button class="btn btn-customm">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3 filter-item" data-category="ac">  <!-- Product 7 -->
+            <div class="card product-card">
+                <div class="image-box">
+                    <img src="images/Air_Conditioner_2_PEL.png" alt="Air Conditioner">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">PEL InverterOn Fit Cool T3 (H&C) Air Conditioner</h5>
+                    <div class="stars">
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                    </div>
+                    <h5 class="text-dark mb-3">Rs. 1,29,900</h5>
+                    <button class="btn btn-customm">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3 filter-item" data-category="ac">  <!-- Product 8 -->
+            <div class="card product-card">
+                <div class="image-box">
+                    <img src="images/Air_Conditioner_3_PEL.png" alt="Air Conditioner">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">PEL InverterOn Prismo T3 (H&C) Air Conditioner</h5>
+                    <div class="stars">
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                    </div>
+                    <h5 class="text-dark mb-3">Rs. 1,33,900</h5>
+                    <button class="btn btn-customm">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3 filter-item" data-category="ac">  <!-- Product 9 -->
+            <div class="card product-card">
+                <div class="image-box">
+                    <img src="images/Air_Conditioner_4_PEL.png" alt="Air Conditioner">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">PEL InverterOn Turbo DC Ultimate T3 (H&C)</h5>
+                    <div class="stars">
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                    </div>
+                    <h5 class="text-dark mb-3">Rs. 1,33,900</h5>
+                    <button class="btn btn-customm">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3 filter-item" data-category="ac">  <!-- Product 10 -->
+            <div class="card product-card">
+                <div class="image-box">
+                    <img src="images/Air_Conditioner_5_PEL.png" alt="Air Conditioner">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">PEL InverterOn Bold+Air Conditioner </h5>
+                    <div class="stars">
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                    </div>
+                    <h5 class="text-dark mb-3">Rs. 2,84,900</h5>
+                    <button class="btn btn-customm">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3 filter-item" data-category="ac">  <!-- Product 11 -->
+            <div class="card product-card">
+                <div class="image-box">
+                    <img src="images/Air_Conditioner_6_PEL.png" alt="Air Conditioner">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">PEL InverterOn Ultimate 4 Ton Air Conditioner</h5>
+                    <div class="stars">
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                    </div>
+                    <h5 class="text-dark mb-3">Rs. 5,49,900</h5>
+                    <button class="btn btn-customm">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <!-- Category 3 LEDs -->
+         <div class="col-12 col-md-6 col-lg-3 filter-item" data-category="led">  <!-- Product 12 -->
+            <div class="card product-card">
+                <div class="image-box">
+                    <img src="images/LED 1_PEL.png" alt="LEDs">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">PEL HD 32 Non Smart Bezel-Less LED TV</h5>
+                    <div class="stars">
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                    </div>
+                    <h5 class="text-dark mb-3">Rs. 37,900</h5>
+                    <button class="btn btn-customm">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3 filter-item" data-category="led">  <!-- Product 13 -->
+            <div class="card product-card">
+                <div class="image-box">
+                    <img src="images/LED_2_PEL.png" alt="LEDs">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">PEL QLED 43 Smart Google Bezel-less LED TV </h5>
+                    <div class="stars">
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                    </div>
+                    <h5 class="text-dark mb-3">Rs. 79,900</h5>
+                    <button class="btn btn-customm">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3 filter-item" data-category="led">  <!-- Product 14 -->
+            <div class="card product-card">
+                <div class="image-box">
+                    <img src="images/LED_3_PEL.png" alt="LEDs">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">PEL QLED 50 Smart Google Bezel-less LED TV 109,900</h5>
+                    <div class="stars">
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                    </div>
+                    <h5 class="text-dark mb-3">Rs. 1,09,900</h5>
+                    <button class="btn btn-customm">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+         <div class="col-12 col-md-6 col-lg-3 filter-item" data-category="led">  <!-- Product 15 -->
+            <div class="card product-card">
+                <div class="image-box">
+                    <img src="images/LED_4_PEL.png" alt="LEDs">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">PEL Full HD Smart Google Bezel-less LED TV</h5>
+                    <div class="stars">
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                    </div>
+                    <h5 class="text-dark mb-3">Rs. 70,900</h5>
+                    <button class="btn btn-customm">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3 filter-item" data-category="led">  <!-- Product 16 -->
+            <div class="card product-card">
+                <div class="image-box">
+                    <img src="images/LED_5_PEL.png" alt="LEDs">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">PEL QLED 58 Smart Google Bezel-less LED TV</h5>
+                    <div class="stars">
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                    </div>
+                    <h5 class="text-dark mb-3">Rs. 1,28,900</h5>
+                    <button class="btn btn-customm">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <!-- Category 4/ Water Dispensers -->
+         <div class="col-12 col-md-6 col-lg-3 filter-item" data-category="waterdispenser">  <!-- Product 17 -->
+            <div class="card product-card">
+                <div class="image-box">
+                    <img src="images/Water_Dispenser_3_PEL.png" alt="waterdis">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">PEL 425 Flat Glassdoor Dispenser </h5>
+                    <div class="stars">
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                    </div>
+                    <h5 class="text-dark mb-3">Rs. 37,900</h5>
+                    <button class="btn btn-customm">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+         <div class="col-12 col-md-6 col-lg-3 filter-item" data-category="waterdispenser">  <!-- Product 18 -->
+            <div class="card product-card">
+                <div class="image-box">
+                    <img src="images/Water_Dispenser_2_PEL.png" alt="waterdis">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">PEL 315 Smart Water Dispenser </h5>
+                    <div class="stars">
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                    </div>
+                    <h5 class="text-dark mb-3">Rs. 35,900</h5>
+                    <button class="btn btn-customm">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <!-- Category 5/ Washing Machine -->
+         <div class="col-12 col-md-6 col-lg-3 filter-item" data-category="washingmachine">  <!-- Product 19 -->
+            <div class="card product-card">
+                <div class="image-box">
+                    <img src="images/Washing_Machine_1_PEL.png" alt="washingmac">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">PEL Washing Machine Semi Auto </h5>
+                    <div class="stars">
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                    </div>
+                    <h5 class="text-dark mb-3">Rs. 26,500</h5>
+                    <button class="btn btn-customm">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3 filter-item" data-category="washingmachine">  <!-- Product 20 -->
+            <div class="card product-card">
+                <div class="image-box">
+                    <img src="images/Washing_Machine_2_PEL.png" alt="washingmac">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">PEL Washing Machine Semi Auto Twin Tub</h5>
+                    <div class="stars">
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                      <i class="fa fa-star" aria-hidden="true"></i>
+                      <i class="fa fa-star" aria-hidden="true"></i>  
+                    </div>
+                    <h5 class="text-dark mb-3">Rs. 39,900</h5>
+                    <button class="btn btn-customm">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+  </div>
+    </main>
+
+    <div class="main-footer">
+        <footer class="footer">
+
+            <div class="footer-icons">
+                <a href="https://www.instagram.com/laimperial2025" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/923221830846" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://maps.google.com" target="_blank"><i class="fas fa-map-marker-alt"></i></a>
+            </div>
+
+            <div class="footer-container">
+
+                <div class="footer-col">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="index.html" class="footer-link">Home</a></li>
+                        <li><a href="haier.html" class="footer-link">Products</a></li>
+                        <li><a href="about.html" class="footer-link">About Us</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact</a></li>
+                        <li><a href="contact.html" class="footer-link">Services</a></li>
+                        <li><a href="faqs.html" class="footer-link">FAQs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h5>About Us</h5>
+                    <p>We provide the best products<br>and services with dedication<br>and quality.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Contact</h5>
+                    <p>Email: la.imperial@gmail.com</p>
+                    <p>Phone: +923221830846</p>
+                    <p>Address: Karachi, Pakistan</p>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Stay Connected</h5>
+                    <form class="footer-form">
+                        <input type="text" class="footer-input" placeholder="Enter your message">
+                        <button type="submit" class="footer-btn">Contact Us</button>
+                    </form>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Scan QR</h5>
+                    <a href="https://drive.google.com/file/d/1TgBfdu9M2OJC37KDScpyEYfGWi8EQZ4X/view"
+                        target="_blank" class="footer-qr-link">
+                        <div id="footer-qr"></div>
+                    </a>
+                </div>
+
+            </div>
+
+            <hr>
+            <p class="footer-copy">© 2025 Your Company. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+   <!-- qr code -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <!-- js linked -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

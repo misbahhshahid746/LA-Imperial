@@ -1,0 +1,1573 @@
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+.page-layout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content {
+    flex: 1;
+}
+
+/*  NAVBAR CSS  */
+
+
+.main-navbar .navbar-nav .nav-link {
+    position: relative;
+    color: white;
+    display: inline-block; 
+    width: fit-content;    
+    margin: 0 auto;       
+}
+
+.main-navbar .navbar-nav .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: red;
+    transition: 0.3s;
+}
+
+.main-navbar .navbar-nav .nav-link:hover::after,
+.main-navbar .navbar-nav .dropdown-toggle:hover::after {
+    width: 100%;
+}
+
+.main-navbar .navbar-nav .nav-link:hover {
+    color: red;
+}
+
+/* Base style for logo */
+.main-navbar .big-logo {
+    z-index: 10;
+}
+
+
+.main-navbar .navbar {
+    height: 70px; 
+    overflow: visible;
+}
+
+.main-navbar .btn-custom {
+    position: relative;
+    background: white;
+    color: black;
+    margin-left: 10px;
+    transition: color 0.5s;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 4px;    
+}
+
+.main-navbar .btn-custom::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: red;
+    transition: 0.5s;
+}
+
+.main-navbar .btn-custom:hover {
+    color: white;
+    background-color: transparent;
+}
+
+.main-navbar .btn-custom:hover::after {
+    width: 100%;
+}
+
+/* FOOTER CSS */
+
+.main-footer .footer {
+    background-color: black;
+    color: white;
+    padding: 40px 20px 20px;
+    width: 100%;
+}
+
+.main-footer .footer-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.main-footer .footer-icons a {
+    color: white;
+    font-size: 26px;
+    transition: 0.3s;
+}
+
+.main-footer .footer-icons a:hover {
+    color: red;
+}
+
+.main-footer .footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.main-footer .footer-col {
+    flex: 1;
+    min-width: 200px;
+    margin: 10px;
+    text-align: center;
+}
+
+.main-footer .footer-col h5 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.main-footer .footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.main-footer .footer-col ul li {
+    margin-bottom: 10px;
+}
+
+.main-footer .footer-link {
+    color: white;
+    text-decoration: none;
+    position: relative;
+}
+
+.main-footer .footer-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0;
+    height: 2px;
+    background: red;
+    transition: 0.3s;
+}
+
+.main-footer .footer-link:hover::after {
+    width: 100%;
+}
+
+.main-footer .footer-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.main-footer .footer-input {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+.main-footer .footer-btn {
+    padding: 10px;
+    background: white;
+    color: black;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.main-footer .footer-btn:hover {
+    background: red;
+    color: white;
+}
+
+.main-footer hr {
+    border: 0.5px solid white;
+    margin: 25px 0;
+}
+
+.main-footer .footer-copy {
+    text-align: center;
+    margin: 0;
+    font-size: 14px;
+}
+
+.main-footer #footer-qr {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+    .main-footer .footer-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+
+/*FOR DESKTOP RULESv*/
+
+@media (min-width: 992px) {
+    .main-navbar .big-logo {
+        position: absolute;
+        left: -120px;
+        top: -60px;
+        height: 190px;
+        display: block;
+    }
+}
+
+
+/* MOBILE FIXES                              */
+
+@media (max-width: 991px) {
+    
+    /* 1. Reset Height for Sidebar */
+    .main-navbar .navbar {
+        height: auto !important;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    /* 2. Stack Logo & Hamburger */
+    .main-navbar .container-fluid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* 3. Center Logo */
+    .main-navbar .big-logo {
+        position: static; 
+        height: 70px;     
+        margin-bottom: 10px;
+        display: block;
+    }
+
+    /* 4. Center Hamburger */
+    .navbar-toggler {
+        margin: 0 auto !important;
+    }
+
+    /* 5. Center Sidebar Content */
+    .offcanvas-body {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .main-navbar .navbar-nav {
+        margin-top: 10px;
+        margin-bottom: 20px;
+    }
+
+    
+    .main-navbar .btn-container {
+        flex-direction: column; 
+        align-items: center;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .main-navbar .btn-custom {
+        margin-left: 0; 
+        width: 150px;
+        text-align: center;
+    }
+}
+
+/* HOME PAGE STYLES             */
+
+/* --- 1. Home Banner (Fixed Video Width) --- */
+.home-banner-wrapper {
+    position: relative;
+    
+    height: 100vh; 
+    width: 100%;
+    overflow: hidden;
+    background-color: black; /* Fallback */
+}
+
+.home-banner-slide {
+    height: 100%; }
+
+
+.home-banner-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    z-index: 0;
+    filter: brightness(0.6);
+}
+
+.home-banner-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.home-caption {
+    z-index: 1; /* Puts text above video */
+    bottom: 20%;
+}
+
+.home-caption h5 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* --- 2. Home Product Cards (Christmas & Best Sellers) --- */
+.home-heading {
+    margin: 20px 0 40px;
+    font-weight: 600;
+}
+
+.home-product-card {
+    border: none;
+    border-radius: 15px;
+    background: linear-gradient(145deg, #ffffff, #e6e6e6);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    height: 100%;
+}
+
+.home-product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.home-image-wrapper {
+    height: 200px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: transparent;
+}
+
+.home-image-wrapper img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.home-product-card:hover .home-image-wrapper img {
+    transform: scale(1.05);
+}
+
+.home-card-body {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-bottom: 20px;
+}
+
+.home-card-body h5 {
+    margin-bottom: 5px;
+    font-size: 1rem;
+}
+
+.home-stars {
+    color: #ffc107;
+    margin-bottom: 10px;
+}
+
+.home-btn-cart {
+    border: 2px solid #333;
+    font-weight: 600;
+    border-radius: 25px;
+    padding: 8px 25px;
+    transition: all 0.3s ease;
+    background: transparent;
+    color: #333;
+    margin-top: 10px;
+}
+
+.home-btn-cart:hover {
+    background-color: red;
+    color: white;
+    border-color: red;
+}
+
+/* --- 3. Home Brands Section --- */
+#home-brands-section {
+    background-color: black;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#home-brands-section h1 {
+    color: white;
+    font-size: 3rem;
+    margin-bottom: 40px;
+}
+
+.home-brands-wrapper {
+    padding: 20px;
+}
+
+.home-brand-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.home-brand-icon {
+    background-color: white;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    transition: 0.4s ease;
+}
+
+.home-brand-icon:hover {
+    transform: scale(1.1);
+}
+
+.home-brand-icon img {
+    width: 60%;
+    height: auto;
+}
+
+.home-brand-name {
+    color: white;
+    font-size: 1.2rem;
+}
+
+/* --- 4. Home About Us Section --- */
+.home-about-section {
+    padding-bottom: 40px;
+}
+
+.home-section-title {
+    text-align: center;
+    font-size: 4rem;
+    color: #5e5d5d;
+    padding: 1rem;
+    margin: 2rem 0;
+    background: #f3f3f3; 
+}
+
+.home-section-title span {
+    color: red; /* Highlight color */
+}
+
+.home-video-container video {
+    width: 100%;
+    border: 1rem solid #eee;
+    border-radius: 0.5rem;
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+.home-about-content h3 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-top: 15px;
+}
+
+.home-about-content p {
+    font-size: 15px;
+    color: #666;
+    padding: 1rem 0;
+    line-height: 1.8;
+}
+
+/* --- 5. Home Reviews Section --- */
+.home-reviews-section {
+    padding-bottom: 50px;
+}
+
+.home-reviews-container {
+    justify-content: center;
+}
+
+.home-review-box {
+    box-shadow: 0 .5rem 1.5rem rgba(0, 0, 0, 0.1);
+    border-radius: .5rem;
+    padding: 2rem;
+    position: relative;
+    background: white;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.home-quote-icon {
+    position: absolute;
+    bottom: 1rem;
+    right: 1rem;
+    font-size: 3rem;
+    color: #eee;
+    z-index: 0;
+}
+
+.home-user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+    z-index: 1;
+}
+
+.home-user-info h3 {
+    font-size: 1.2rem;
+    color: #333;
+    margin: 0;
+}
+
+.home-user-info span {
+    font-size: 0.9rem;
+    color: #999;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 768px) {
+    .home-banner-wrapper {
+        height: 60vh; /* Smaller height on mobile */
+    }
+    
+    .home-caption h5 {
+        font-size: 2rem;
+    }
+    
+    .home-section-title {
+        font-size: 2.5rem;
+    }
+}
+/* dawlance code */
+/* home page */
+        /* banner starts */
+        banner-section{
+    position: relative;
+    height: 60vh;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.banner-video{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(0.6);
+}
+.carousel-caption h5{
+   text-align: center;
+    justify-content:center ;
+    align-items: center;
+}
+.carousel-caption p{
+   text-align: center;
+    justify-content:center ;
+    align-items: center;
+}
+
+/* reponsive */
+@media (max-width: 768px) {
+        .banner-content h5 {
+            font-size: 2rem; 
+        }
+        .banner-section p{
+            min-height: 50vh; 
+        }
+    
+    }
+        /* banner ends */
+
+        /* cards stars */
+        .carousel-inner h1{
+            margin: 20px;
+            justify-content: center;
+            align-items: center;
+        }
+        .image-wrapper{
+           max-width: 100%;
+          height: 250px;
+           display: flex;
+         align-items: center;
+         padding: 20px;  
+         justify-content: center;
+         background-color: #eee;
+         border-bottom: 1px solid #eee;
+         }
+        .image-wrapper img{
+         max-height: 100%;
+          max-width: 100%;
+         object-fit: contain;
+         transition: transform 0.3s ease;   
+         }
+         .card{
+            border-radius: 8px;
+            border: none;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+            background-color: #eee;
+            
+         }
+         .card:hover .image-wrapper img{
+            transform: scale(1.05);
+         }
+          .btn-customm{
+    border: 2px solid #333;
+    font-weight: 600;
+    border-radius: 25px;
+    padding: 8px 25px;
+    transition: all 0.3s ease;
+    background: transparent;
+    margin-top: auto;
+}
+.btn-customm:hover{
+    background-color: red;
+    color: white;
+    border-color: red;
+}
+a{
+    color: black;
+    text-decoration: none;
+}
+        /* cards ends */
+
+        /* our brands starts */       
+        #collection-container{
+            background-color: black;
+            display: flex;
+            flex-direction: column;
+            place-items: center;
+            padding: 20px ;
+        }
+         #collection-container h1{
+        color: rgb(64, 64, 64);
+        font-weight: 500;
+        font-size: 50px;
+        margin-top: 40px;
+       }
+        #brands-wrapper{
+    display: flex;
+    justify-content: space-around;
+    width: 70%;
+    padding: 50px;
+    }
+.brands{
+    display: flex;
+    flex-direction: column;
+    place-items: center;
+}
+.brand-icon{
+    background-color: white;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+    display: flex;
+    place-items: center;
+    justify-content: center;
+    transition: 0.4s ease-in-out;
+}
+.brand-name{
+    color: white;
+}       
+        /* our brands ends */
+
+        /* why choose us starts */
+        .heading{
+            text-align: center;
+            font-size: 4rem;
+            color: #5e5d5d;
+            padding: 1rem;
+            margin: 2rem 0;
+            background:black;
+        }
+        .heading span{
+            color: white;
+        }
+        .about .row{
+            display: flex;
+            align-items: center;
+            gap: 4rem;
+            flex-wrap: wrap;
+        }
+        .about .row .video-container{
+            flex: 1 1 45%;
+        }
+        .about .row .video-container video{
+            width: 100%;
+            border: 1.5rem solid white;
+            border-radius: .5rem;
+            box-shadow: 0 .5rem 1rem rgba(0, 0, 0, 0.1);
+            height: auto;
+            object-fit: cover;
+        }
+        .about .row .content{
+            flex: 1 1 45%;
+        }
+        .about .row .content h3{
+            font-size: 3rem;
+            color: black;
+        }
+        .about .row .content p{
+            width: 100%;
+            font-size: 15px;
+            color: #999;
+            padding:1.5rem 0;
+            padding-top: 1rem;
+            line-height: 1.6;
+        }
+        /* why choose us ends */
+
+        /* reviews starts */
+        .reviews .box-container{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+        .reviews .box-container .box{
+            flex: 0 0 calc(33.33% - 1.5rem);
+            box-shadow: 0 .5rem 1.5rem rgba(0, 0, 0, 0.1);
+            border-radius: .5rem;
+            padding: 3rem 2rem;
+            position: relative;
+        }
+       
+        .box .fa-quote-right{ 
+            position: absolute;
+            bottom: 3rem;
+            right: 3rem;
+            font-size: 3.5rem;
+            color: black;
+        }
+        .user-info{
+            display: flex;
+            align-items: center;
+            padding-top: 2rem;
+        }   
+        .user-info h3{
+            font-size: 2rem;
+            color: #333;           
+        }
+        .user-info span{
+            font-size: 1.5rem;
+            color: #999;           
+        }
+
+        /* reviews ends */
+        /* home page ends */
+/* products starts */
+/* banner */
+.banner-section{
+    position: relative;
+    height: 60vh;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.banner-video{
+    position: absolute;
+    top: 8;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(0.6);
+}
+.banner-content h1{
+    font-size: 3.5rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+}
+/* Card Styling */
+.product-card{
+     border: none;
+    border-radius: 15px;
+    background: linear-gradient(145deg, #ffffff, #e6e6e6);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2); */
+}
+
+.product-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+.image-box{
+    height: 250px;
+    width: 100%;
+    background-color: #eee`;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    border-bottom: 1px solid #eee;
+}
+.image-box img{
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+.product-card:hover .image-box img{
+    transform: scale(1.05);
+}
+/* Body & Buttons */
+.card-body{
+    text-align: center;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+.stars{
+    color: #ffc107;
+}
+.btn-customm{
+    border: 2px solid #333;
+    font-weight: 600;
+    border-radius: 25px;
+    padding: 8px 25px;
+    transition: all 0.3s ease;
+    background: transparent;
+    margin-top: auto;
+}
+.btn-customm:hover{
+    background-color: red;
+    color: white;
+    border-color: red;
+}
+.fade-in { animation: fadeIn 0.5s; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @media (max-width: 768px) {
+        .banner-content h1 {
+            font-size: 2rem; 
+        }
+        .banner-section {
+            min-height: 50vh; 
+        }
+    
+    }
+    /* about us */
+    .container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 20px;
+    margin-top: 50px;
+}
+
+
+h1 {
+    text-align: center;
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+.lead {
+    text-align: center;
+    max-width: 750px;
+    margin: auto;
+    font-size: 18px;
+    color: #444;
+}
+
+
+.hero-img {
+    width: 100%;
+    height: 320px;
+    margin: 45px 0;
+    background-image: url("../images/contact-img.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+}
+
+
+.stats {
+    display: flex;
+    gap: 25px;
+    margin: 50px 0;
+}
+
+.stat {
+    flex: 1;
+    border: 1px solid #000;
+    padding: 30px 20px;
+    text-align: center;
+    transition: .3s;
+}
+
+.stat b {
+    font-size: 38px;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.stat:hover {
+    background: #000;
+    color: #fff;
+    transform: translateY(-6px);
+}
+
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 60px;
+}
+
+.feature {
+    border: 1px solid #000;
+    padding: 25px;
+    transition: .3s;
+}
+
+.feature:hover {
+    background: #000;
+    color: #fff;
+    transform: translateY(-6px);
+}
+
+
+.two-col {
+    margin-bottom: 50px;
+}
+
+.mission ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+.mission li {
+    margin-bottom: 6px;
+}
+
+
+.team-title {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.team-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.team-card {
+    background: #000;
+    color: #fff;
+    padding: 25px 20px;
+    text-align: center;
+    border-radius: 12px;
+    min-height: 220px;
+    transition: .3s;
+}
+
+.team-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.avatar {
+    width: 60px;
+    height: 60px;
+    background: #ffffff;
+    color: #000;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 0 auto 12px;
+}
+
+.team-card p {
+    font-size: 14px;
+    opacity: .8;
+}
+
+
+@media(max-width:992px) {
+    .team-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width:768px) {
+    .stats {
+        flex-direction: column;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width:576px) {
+    .team-cards {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+}
+/* contact */
+
+.contact-page-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    margin-top: 50px; /* Space for fixed navbar */
+    background-image: url('../images/contact-img.jpg');
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+}
+
+
+.contact-page-section::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: -1;
+}
+
+/* --- Header --- */
+.contact-page-header {
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.contact-page-header h2 {
+    color: white;
+    font-weight: bold;
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+/* --- Layout --- */
+.contact-page-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* --- Left Column: Info --- */
+.contact-page-info {
+    width: 50%;
+}
+
+.contact-page-item {
+    display: flex;
+    margin-bottom: 30px;
+}
+
+.contact-page-icon {
+    height: 50px;
+    width: 50px;
+    text-align: center;
+    border-radius: 50%;
+}
+
+.contact-page-icon i {
+    font-size: 30px;
+    color: white;
+    line-height: 50px; /* Fixed alignment */
+}
+
+.contact-page-icon:hover i,
+.contact-page-icon:hover {
+    cursor: pointer;
+    color: red;
+}
+
+/* Ensure links inside icons inherit color properly */
+.contact-page-icon a {
+    text-decoration: none;
+}
+.contact-page-icon a i {
+    color: white;
+    transition: 0.3s;
+}
+.contact-page-icon a:hover i {
+    color: red;
+}
+
+.contact-page-text {
+    margin-left: 20px;
+}
+
+.contact-page-text h4 {
+    color: white;
+    font-size: 1.4rem;
+    margin-bottom: 5px;
+}
+
+.contact-page-text p {
+    color: white;
+    font-size: 1em;
+    margin: 0;
+}
+
+/* --- Right Column: Form --- */
+.contact-page-form-wrapper {
+    background-color: transparent; /* Exact original requirement */
+    padding: 40px;
+    width: 45%;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+.contact-page-form-wrapper h2 {
+    font-weight: bold;
+    font-size: 2em;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.contact-page-input-box {
+    position: relative;
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Input Fields Styling */
+.contact-page-input-box input,
+.contact-page-input-box textarea {
+    width: 100%;
+    padding: 10px 0px;
+    border-radius: 10px;
+    font-size: 16px;
+    margin: 10px 0;
+    border: none;
+    background-color: transparent;
+    border: 2px solid rgb(192, 187, 187); /* Exact original border color */
+    outline: none;
+    resize: none;
+    color: white; /* Added to ensure text is visible */
+}
+
+.contact-page-input-box textarea {
+    height: 100px; /* Default height for textarea */
+}
+
+/* Label Animation */
+.contact-page-input-box span {
+    position: absolute;
+    left: 10px; /* Adjusted slightly for padding */
+    top: 10px;
+    padding: 5px 0;
+    font-size: 16px;
+    margin: 10px 0;
+    pointer-events: none;
+    transition: 0.5s;
+    color: #cdc9c9;
+}
+
+.contact-page-input-box input:focus ~ span,
+.contact-page-input-box input:valid ~ span,
+.contact-page-input-box textarea:focus ~ span,
+.contact-page-input-box textarea:valid ~ span {
+    color: white;
+    font-size: 15px;
+    transform: translateY(-30px); /* Moved up to clear the input */
+    background: black; /* Optional: adds background to label to read over border */
+    padding: 0 5px;
+}
+
+/* Submit Button */
+.contact-page-input-box input[type="submit"] {
+    width: 100%;
+    background-color: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 22px;
+    border: 1px solid red;
+    transition: 0.5s;
+}
+
+.contact-page-input-box input[type="submit"]:hover {
+    background-color: black;
+    color: white;
+    border-color: white; 
+}
+
+/* --- Responsive --- */
+@media (max-width: 991px) {
+    .contact-page-section {
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+    .contact-page-row {
+        flex-direction: column;
+    }
+    .contact-page-info {
+        margin-bottom: 40px;
+        width: 100%;
+    }
+    .contact-page-form-wrapper {
+        width: 100%;
+        padding: 0; 
+    }
+}
+/* service css */
+
+.services-page-section {
+    padding: 80px 0;
+    background-color: #f9fafb;
+}
+
+.services-page-title {
+    font-size: 3rem;
+    font-weight: 600;
+    color: #222;
+}
+
+.services-page-subtitle {
+    font-size: 16px;
+    color: #666;
+    margin-top: 10px;
+}
+
+/* --- Service Cards --- */
+.svc-card-item {
+    background: black;
+    padding: 40px 30px;
+    border-radius: 12px;
+    text-align: center;
+    height: 100%;
+    transition: 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.svc-card-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+.svc-card-icon {
+    width: 80px;
+    height: 80px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+}
+
+.svc-card-icon i {
+    font-size: 32px;
+    color: #0d6efd; /* Blue icon color */
+}
+
+.svc-card-item h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.svc-card-text {
+    font-size: 15px;
+    color: white;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* --- Responsive Text --- */
+@media (max-width: 576px) {
+    .services-page-title {
+        font-size: 2.2rem;
+    }
+}
+
+/* ================= FEEDBACK FORM STYLES ================= */
+
+/* Wrapper (Blended Look as requested) */
+.svc-feedback-wrapper {
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+}
+
+.svc-feedback-header h2 {
+    font-weight: bold;
+}
+
+/* Form Inputs */
+.svc-form-input,
+.svc-form-select {
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    transition: all 0.3s ease;
+    box-shadow: none;
+}
+
+.svc-form-input:focus,
+.svc-form-select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 2px rgba(13,110,253,0.15);
+}
+
+/* --- Star Rating --- */
+.svc-star-rating {
+    display: flex;
+    justify-content: center;
+    margin: 15px 0 25px;
+}
+
+.svc-star {
+    font-size: 28px;
+    padding: 4px;
+    margin: 0 6px;
+    cursor: pointer;
+    color: #ccc;
+    transition: color 0.2s ease;
+}
+
+.svc-star:hover,
+.svc-star.selected {
+    color: gold;
+}
+/* faqs css */
+.faqs-page-wrapper {
+    background-color: #F5F5F5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px 15px; /* Added top padding to clear fixed navbar */
+    min-height: 80vh;
+    font-family: 'Lato', sans-serif;
+}
+
+.faqs-main-title {
+    margin-top: 20px;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #333;
+    text-align: center;
+}
+
+/* Inner content box width limiter */
+.faqs-content-box {
+    width: 100%;
+    max-width: 900px;
+}
+
+/* Individual FAQ Item Container (The black box) */
+.faqs-item-container {
+    background-color: #000;
+    color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.25);
+    margin: 15px 0;
+    width: 100%;
+    overflow: hidden; /* Keeps border radius nice when expanding */
+}
+
+/* The Question Header */
+.faqs-question {
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 20px 60px 20px 20px;
+    position: relative;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.faqs-question:hover {
+    background-color: #222; /* Slightly lighter black on hover */
+}
+
+/* The Plus/Cross Icon */
+.faqs-question::after {
+    content: "+";
+    font-size: 2rem;
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: transform 0.3s ease;
+}
+
+
+.faqs-question.active::after {
+    transform: translateY(-50%) rotate(45deg);
+}
+
+
+.faqs-answer-wrapper {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out; /* Smooth slide animation */
+    background-color: #1a1a1a; /* Slightly distinct background for answer area */
+}
+
+
+.faqs-answer-text {
+    padding: 20px;
+    line-height: 1.6;
+    color: #ddd; 
+}
+
+
+@media (max-width: 768px) {
+    .faqs-question {
+        font-size: 1rem;
+        padding-right: 50px;
+    }
+    
+    .faqs-main-title {
+        font-size: 2rem;
+    }
+}
+/* gallery css */
+.gallery-page-section {
+    background-color: #000; 
+    color: #fff;            
+    font-family: Arial, sans-serif;
+    padding: 80px 20px; /* Top padding accounts for fixed navbar */
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.gallery-page-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Flex Container */
+.gallery-page-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+/* Image Styling */
+.gallery-page-img {
+    width: 250px;          
+    height: 250px;         
+    object-fit: contain; 
+    background-color: white; 
+    border: 2px solid #fff; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s;
+    cursor: pointer;
+}
+
+/* Hover Effects (Zoom & brightness) */
+.gallery-page-img:hover {
+    transform: scale(1.3); /* Slightly reduced from 1.5 to prevent too much overlap */
+    z-index: 10;         
+    box-shadow: 0 10px 20px rgba(255, 255, 255, 0.4); 
+    position: relative;
+    filter: brightness(1.1);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+    .gallery-page-img {
+        width: 180px;
+        height: 180px; /* kept square aspect ratio */
+    }
+}
+
+@media (max-width: 768px) {
+    .gallery-page-img {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .gallery-page-title {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-page-img {
+        width: 130px;
+        height: 130px;
+    }
+    
+    .gallery-page-section {
+        padding: 60px 10px;
+    }
+}
+/* login page css */
+/* 1. Define the height of the banner container */
+.home-banner-slide {
+    position: relative;
+    height: 100vh;      
+    width: 100%;
+    overflow: hidden;  
+}
+
+
+.home-banner-slide video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  /* <--- THIS IS THE KEY. It crops the video to fit perfectly. */
+    z-index: 0;         /
+}
+
+/* 3. Ensure the text stays on top */
+.home-caption {
+    z-index: 10;
+}
